@@ -58,13 +58,13 @@
 ##โครงสร้างโปรเจกต์ (Project Structure)
 
 eeg_project/
-├── k_cluster_run.py      # รันทุกขั้นตอนของโปรเจกต์ตามลำดับ
-├── load_data.py          # ขั้นตอนที่ 1: โหลดและทำความสะอาดข้อมูลดิบ -> results/eeg_raw.csv
-├── preprocess.py         # ขั้นตอนที่ 2: สกัดฟีเจอร์ -> results/eeg_features.csv
-├── k_mean.py             # ขั้นตอนที่ 3: Elbow/Silhouette, K-Means (k=5, k=2), PCA -> results/*.csv
-├── tune_kmean.py         # ขั้นตอนที่ 4: จูนพารามิเตอร์ (Grid Search & Stability) -> results/tuning_*.csv
-├── evaluation.py         # ขั้นตอนที่ 5: คำนวณตัวชี้วัดการประเมินผล -> results/evaluation.csv
-├── plot_result.py        # ขั้นตอนที่ 6: อ่านผลลัพธ์ .csv และสร้างกราฟ -> figures/*.png
-├── features_raw.csv      # ไฟล์ข้อมูลนำเข้าดิบ
-├── results/              # ไฟล์ผลลัพธ์รูปแบบ .csv
-└── figures/              # ไฟล์กราฟผลลัพธ์รูปแบบ .png
+k_cluster_run.py      # รันทุกขั้นตอนของโปรเจกต์ตามลำดับ
+load_data.py          # โหลดและทำความสะอาดข้อมูลดิบ -> results/eeg_raw.csv
+preprocess.py         # สกัดฟีเจอร์ -> results/eeg_features.csv
+k_mean.py             # Elbow/Silhouette, K-Means (k=5, k=2), PCA -> results/*.csv
+tune_kmean.py         # จูนพารามิเตอร์ (Grid Search & Stability) -> results/tuning_*.csv
+evaluation.py         # คำนวณตัวชี้วัดการประเมินผล -> results/evaluation.csv
+plot_result.py        # อ่านผลลัพธ์ .csv และสร้างกราฟ -> figures/*.png
+features_raw.csv      # ไฟล์ข้อมูลนำเข้าดิบ
+results/              # ไฟล์ผลลัพธ์รูปแบบ .csv
+figures/              # ไฟล์กราฟผลลัพธ์รูปแบบ .png
