@@ -46,8 +46,6 @@
 
 ## ผังงาน (Flowchart)
 
-```mermaid
-flowchart TD
     A[ข้อมูลนำเข้า: features_raw.csv / EEG Dataset] --> B[load_data.py: ทำความสะอาดข้อมูล & สร้าง results/eeg_raw.csv]
     B --> C[preprocess.py: สกัดฟีเจอร์ทางสถิติ & สร้าง results/eeg_features.csv]
     C --> D[k_mean.py: ปรับสเกล, Elbow/Silhouette k=2..10, K-Means k=5 & k=2, PCA]
