@@ -64,12 +64,12 @@ flowchart TD
 ```text
 eeg_project/
 ├── k_cluster_run         # รันทุกขั้นตอนของโปรเจกต์ตามลำดับ
-├── load_data             # ขั้นตอนที่ 1: โหลดและทำความสะอาดข้อมูลดิบ
-├── preprocess            # ขั้นตอนที่ 2: สกัดฟีเจอร์
-├── k_mean                # ขั้นตอนที่ 3: Elbow/Silhouette, K-Means (k=5, k=2), PCA
-├── tune_kmean            # ขั้นตอนที่ 4: จูนพารามิเตอร์ (Grid Search และ Stability)
-├── evaluation            # ขั้นตอนที่ 5: คำนวณตัวชี้วัดการประเมินผล
-├── plot_result           # ขั้นตอนที่ 6: อ่านผลลัพธ์และสร้างกราฟ
+├── load_data             # โหลดและทำความสะอาดข้อมูลดิบ
+├── preprocess            # สกัดฟีเจอร์
+├── k_mean                # Elbow/Silhouette, K-Means (k=5, k=2), PCA
+├── tune_kmean            # จูนพารามิเตอร์ (Grid Search และ Stability)
+├── evaluation            # คำนวณตัวชี้วัดการประเมินผล
+├── plot_result           # อ่านผลลัพธ์และสร้างกราฟ
 ├── features_raw          # ข้อมูลนำเข้าดิบ
 ├── results/              # โฟลเดอร์เก็บไฟล์ผลลัพธ์
 └── figures/              # โฟลเดอร์เก็บไฟล์กราฟผลลัพธ์
