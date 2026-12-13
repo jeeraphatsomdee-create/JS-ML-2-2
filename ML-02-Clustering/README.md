@@ -57,6 +57,8 @@ flowchart TD
     G --> H[เผยแพร่ Source Code, ผลลัพธ์ และ README.md บน Repository]
 
 
+##โครงสร้างโปรเจกต์ (Project Structure)
+
 eeg_project/
 ├── k_cluster_run.py      # รันทุกขั้นตอนของโปรเจกต์ตามลำดับ
 ├── load_data.py          # ขั้นตอนที่ 1: โหลดและทำความสะอาดข้อมูลดิบ -> results/eeg_raw.csv
