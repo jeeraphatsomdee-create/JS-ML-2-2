@@ -62,24 +62,9 @@ ML-03-classification/
 
 **สรุปผล:** การจูนพารามิเตอร์ช่วยให้ค่า 5-fold CV Macro F1 เพิ่มขึ้นจาก `0.478` เป็น `0.544` และ Test Macro F1 เพิ่มขึ้นจาก `0.415` เป็น `0.462` บนชุดทดสอบ สาย `marksman` (F1 `0.667`) และ `tank` (F1 `0.600`) แยกได้ชัดเจนที่สุด ขณะที่ `assassin` และ `support` (F1 `0.250`) ยังจำแนกได้ยากเนื่องจากสเตตัสพื้นฐานซ้อนทับกันและจำนวนตัวอย่างน้อย
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="result_plot/confusion_matrix_tuned_2.png" alt="Confusion matrix - tuned">
-      <br><sub><b>Confusion Matrix:</b> ถูกตามแนวทแยง 9/26 (~34.6%), เทไปทาง fighter 18 ตัวอย่าง</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="result_plot/feature_importance_2.png" alt="Feature importance (tuned tree)">
-      <br><sub><b>Feature Importance:</b> hp (~0.30), mana (~0.27), move_speed (~0.18), ad (~0.16), armor (~0.09), uses_mana (~0.01)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="result_plot/f1_vs_depth_2.png" alt="Macro F1 vs max_depth" width="75%">
-      <br><sub><b>Macro F1 vs max_depth:</b> Val พีค ~0.54 ที่ depth 5–6 ส่วน Train แตะ ~0.93–0.94 ที่ depth สูง</sub>
-    </td>
-  </tr>
-</table>
+<img src="result_plot/confusion_matrix_tuned_2.png" alt="Confusion matrix - tuned">
+<img src="result_plot/feature_importance_2.png" alt="Feature importance (tuned tree)">
+<img src="result_plot/f1_vs_depth_2.png" alt="Macro F1 vs max_depth" width="75%">
 
 ---
 
