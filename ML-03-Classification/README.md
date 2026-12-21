@@ -89,32 +89,4 @@ ML-03-classification/
 
 <table>
   <tr>
-    <td align="center" width="100%"><img src="outputs/f1_vs_depth_4.png" alt="Macro F1 vs max_depth"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Macro F1 vs max_depth</b><br/>คะแนน Train Macro F1 เพิ่มขึ้นต่อเนื่องจนแตะราว ~0.94 ขณะที่ 5-fold Validation Macro F1 พีคแถวความลึก 5–6 (~0.54) แล้วทรงตัว</td>
-  </tr>
-</table>
-
----
-
-## เครื่องมือที่ใช้
-
-- Python
-- NumPy
-- pandas
-- scikit-learn
-- Matplotlib
-
-## การติดตั้งและวิธีใช้งาน
-
-```bash
-python -m venv .venv
-source .venv/bin/activate   # Windows PowerShell: .\.venv\Scripts\Activate.ps1
-pip install numpy pandas matplotlib scikit-learn
-python train_rov_dt.py
-```
-
-## สรุป
-
-โมเดล Multi-label Decision Tree ทำคะแนน 5-fold CV Macro F1 ได้ `0.544` และ Test Macro F1 ได้ `0.462` บน `rov_heroes.csv` ดีกว่าทั้ง Dummy และ Baseline สเตตัสพื้นฐานอย่าง `hp`, `mana`, `move_speed` และ `ad` ช่วยแยกภาพรวมของบทบาทได้ระดับหนึ่ง แต่หากต้องการยกระดับความแม่นยำควรเพิ่มฟีเจอร์เชิงโดเมน (เช่น ระยะโจมตี ประเภทดาเมจ หรือ CC) หรือลองโมเดลกลุ่ม Ensemble เช่น `RandomForestClassifier` และ `ExtraTreesClassifier`
+    <td align="center" width="100%"><img src="outputs/f1_vs_depth_4.png" alt="Macro F1 vs max_
