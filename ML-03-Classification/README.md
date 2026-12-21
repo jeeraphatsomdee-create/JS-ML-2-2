@@ -64,10 +64,9 @@ ML-03-classification/
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="outputs/confusion_matrix_tuned_4.png" alt="Confusion matrix ของโมเดลที่จูนแล้ว"></td>
-    <td align="center" width="50%"><img src="outputs/feature_importance_3.png" alt="Feature importance ของโมเดลที่จูนแล้ว"></td>
+    <td align="center" width="50%"><img src="outputs/confusion_matrix_tuned_4.png" alt="Confusion matrix - tuned"></td>
+    <td align="center" width="50%"><img src="outputs/feature_importance_3.png" alt="Feature importance"></td>
   </tr>
-  <tr>
     <td align="center"><b>Confusion matrix (tuned)</b><br/>โมเดลทาย <code>fighter</code> ได้แม่นยำที่สุด (6 ตัว) แต่มีแนวโน้มดึง <code>assassin</code>, <code>mage</code> และ <code>tank</code> มาเป็น <code>fighter</code> ด้วย</td>
     <td align="center"><b>Feature importance (tuned tree)</b><br/><code>hp</code> (~0.302) และ <code>mana</code> (~0.269) มีความสำคัญสูงสุด ตามด้วย <code>move_speed</code> และ <code>ad</code></td>
   </tr>
