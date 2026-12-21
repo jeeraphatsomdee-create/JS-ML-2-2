@@ -64,11 +64,20 @@ ML-03-classification/
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="outputs/confusion_matrix_tuned_4.png" alt="Confusion matrix - tuned"></td>
-    <td align="center" width="50%"><img src="outputs/feature_importance_3.png" alt="Feature importance"></td>
+    <td align="center" width="50%">
+      <img src="result_plot/confusion_matrix_tuned_2.png" alt="Confusion matrix - tuned">
+      <br><sub><b>Confusion Matrix:</b> ถูกตามแนวทแยง 9/26 (~34.6%), เทไปทาง fighter 18 ตัวอย่าง</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="result_plot/feature_importance_2.png" alt="Feature importance (tuned tree)">
+      <br><sub><b>Feature Importance:</b> hp (~0.30), mana (~0.27), move_speed (~0.18), ad (~0.16), armor (~0.09), uses_mana (~0.01)</sub>
+    </td>
   </tr>
-    <td align="center"><b>Confusion matrix (tuned)</b><br/>โมเดลทาย <code>fighter</code> ได้แม่นยำที่สุด (6 ตัว) แต่มีแนวโน้มดึง <code>assassin</code>, <code>mage</code> และ <code>tank</code> มาเป็น <code>fighter</code> ด้วย</td>
-    <td align="center"><b>Feature importance (tuned tree)</b><br/><code>hp</code> (~0.302) และ <code>mana</code> (~0.269) มีความสำคัญสูงสุด ตามด้วย <code>move_speed</code> และ <code>ad</code></td>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="result_plot/f1_vs_depth_2.png" alt="Macro F1 vs max_depth" width="75%">
+      <br><sub><b>Macro F1 vs max_depth:</b> Val พีค ~0.54 ที่ depth 5–6 ส่วน Train แตะ ~0.93–0.94 ที่ depth สูง</sub>
+    </td>
   </tr>
 </table>
 
