@@ -1,0 +1,2 @@
+mode,test_file,predicted_hero,top1_distance,top3_json
+rgb,images (15).jpeg,Krixi,0.3053,"[{""file"": ""Krixi/images (4).jpeg"", ""hero"": ""Krixi"", ""cosine_distance"": 0.3053}, {""file"": ""Florentino/Lavender_Fantasy_Florentino.webp"", ""hero"": ""Florentino"", ""cosine_distance"": 0.3078}, {""file"": ""Krixi/c22e9e559ea25f728071ae0e832556ca.png"", ""hero"": ""Krixi"", ""cosine_distance"": 0.312}]"
